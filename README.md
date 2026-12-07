@@ -51,7 +51,7 @@ Acredito que a tecnologia não está limitada ao código: ela também está na c
 
 | 💻 Desenvolvimento | 🎨 Design | 🖥️ Infraestrutura e TI | 📊 Negócios |
 |:---:|:---:|:---:|:---:|
-| Front-end | Design gráfico | Infraestrutura de TI | Gestão empresarial |
+| Front-end | Design gráfico | Infraestrutura | Gestão empresarial |
 | Back-end | UI Design | Monitoramento de redes | Empreendedorismo |
 | Full Stack | Identidade visual | Administração de redes | Estratégia |
 | Desenvolvimento web | Branding | Suporte técnico | Inovação |
