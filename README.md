@@ -49,7 +49,7 @@ Acredito que a tecnologia não está limitada ao código: ela também está na c
 |:---:|:---:|:---:|
 | Programação | Design gráfico | Gestão empresarial |
 | Front-end | UI Design | Empreendedorismo |
-| Java e C | Identidade visual | Estratégia |
+| Back-end | Identidade visual | Estratégia |
 | Desenvolvimento web | Branding | Inovação |
 
 </div>
