@@ -1,9 +1,10 @@
 
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D875A5,100:F2C6D8&height=190&section=header&text=Iasmin%20Luise&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Technology%20%7C%20Development%20%7C%20Design%20%7C%20Business&descAlignY=60&descSize=15"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D875A5,100:F2C6D8&height=190&section=header&text=Iasmin%20Luise%20Silva&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Technology%20%7C%20Development%20%7C%20Design%20%7C%20Business&descAlignY=60&descSize=14"/>
 
-# Olá, eu sou a Iasmin! ♡
+# Olá, eu sou a Iasmin Luise Silva! ♡
 
 ### Computer Science Student | Developer | Creative Mind
 
@@ -20,7 +21,7 @@ Unindo tecnologia, criatividade e estratégia para transformar ideias em soluç�
     <img src="https://img.shields.io/badge/Email-E8C5D4?style=for-the-badge&logo=gmail&logoColor=454047"/>
   </a>
   <a href="https://wa.me/5571986319811">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+    <img src="https://img.shields.io/badge/WhatsApp-D875A5?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
 
