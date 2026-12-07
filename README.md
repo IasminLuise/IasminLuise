@@ -19,6 +19,9 @@ Unindo tecnologia, criatividade e estratégia para transformar ideias em soluç�
   <a href="mailto:iasminsantos31@gmail.com">
     <img src="https://img.shields.io/badge/Email-E8C5D4?style=for-the-badge&logo=gmail&logoColor=454047"/>
   </a>
+  <a href="https://wa.me/5571986319811">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+  </a>
 </p>
 
 </div>
