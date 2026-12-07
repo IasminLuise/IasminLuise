@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D875A5,100:F2C6D8&height=190&section=header&text=Iasmin%20Luise%20Silva&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=Technology%20%7C%20Development%20%7C%20Design%20%7C%20Business&descAlignY=60&descSize=14"/>
 
-# Olá, eu sou a Iasmin Luise Silva! ♡
+# Olá, eu sou a Iasmin! ♡
 
 ### Computer Science Student | Developer | Creative Mind
 
