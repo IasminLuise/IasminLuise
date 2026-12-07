@@ -210,19 +210,6 @@ Abril de 2021 – Agosto de 2021
 ---
 
 
-## ✿ GitHub Statistics
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=IasminLuise&show_icons=true&hide_border=true&title_color=D875A5&icon_color=D875A5&text_color=454047&bg_color=FFFFFF&include_all_commits=true"/>
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IasminLuise&layout=compact&hide_border=true&title_color=D875A5&text_color=454047&bg_color=FFFFFF"/>
-
-</div>
-
-
----
-
 <div align="center">
 
 ### ♡ Obrigada por visitar meu perfil!
