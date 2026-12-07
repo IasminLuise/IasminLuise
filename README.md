@@ -49,12 +49,14 @@ Acredito que a tecnologia não está limitada ao código: ela também está na c
 
 <div align="center">
 
-| 💻 Desenvolvimento | 🎨 Design | 📊 Negócios |
-|:---:|:---:|:---:|
-| Programação | Design gráfico | Gestão empresarial |
-| Front-end | UI Design | Empreendedorismo |
-| Back-end | Identidade visual | Estratégia |
-| Desenvolvimento web | Branding | Inovação |
+| 💻 Desenvolvimento | 🎨 Design | 🖥️ Infraestrutura e TI | 📊 Negócios |
+|:---:|:---:|:---:|:---:|
+| Front-end | Design gráfico | Infraestrutura de TI | Gestão empresarial |
+| Back-end | UI Design | Monitoramento de redes | Empreendedorismo |
+| Full Stack | Identidade visual | Administração de redes | Estratégia |
+| Desenvolvimento web | Branding | Suporte técnico | Inovação |
+| Lógica de programação | Design de interfaces | Manutenção de computadores | Gestão de projetos |
+| Desenvolvimento de aplicações | UX Design | Sistemas operacionais | Transformação digital |
 
 </div>
 
